@@ -1,0 +1,18 @@
+{ pkgs, ... }:
+
+{
+  languages.python = {
+    enable = true;
+    version = "3.12";
+    uv = {
+      enable = true;
+      sync.enable = true;
+    };
+  };
+
+  packages = [
+    pkgs.mesa
+    pkgs.libGL
+    pkgs.libx11
+  ];
+}
