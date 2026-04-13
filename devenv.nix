@@ -14,5 +14,8 @@
     pkgs.mesa
     pkgs.libGL
     pkgs.libx11
+    pkgs.xorg.libXrender
+    pkgs.expat
+    pkgs.zlib
   ];
 }
