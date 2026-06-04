@@ -12,9 +12,9 @@
 
   packages = [
     pkgs.mesa
-    pkgs.libGL
+    pkgs.libglvnd
     pkgs.libx11
-    pkgs.xorg.libXrender
+    pkgs.libxrender
     pkgs.expat
     pkgs.zlib
   ];
