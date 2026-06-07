@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "/home/nano/projects/gridfinity/models"
+    ],
+    "allow": [
+      "Bash(/run/current-system/sw/bin/mkdir -p /home/nano/projects/gridfinity/models)"
+    ]
+  }
+}
