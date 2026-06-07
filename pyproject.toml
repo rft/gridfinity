@@ -7,4 +7,7 @@ dependencies = [
     "build123d",
     "cadquery",
     "ocp-vscode",
+    "opencv-python",
+    "numpy",
+    "cqgridfinity",
 ]
